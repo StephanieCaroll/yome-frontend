@@ -1,0 +1,46 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: #f5f5dc; /* Creme */
+  color: #4b3d3d; /* Marrom */
+}
+
+.vintage-card {
+  background-color: #fff; /* Fundo do card branco */
+  border: 1px solid #d1b7a1; /* Borda do card */
+  border-radius: 10px; /* Bordas arredondadas */
+}
+
+.vintage-button {
+  background-color: #d1b7a1; /* Cor do botão */
+  color: #4b3d3d; /* Cor do texto do botão */
+  border: none; /* Remover borda */
+}
+
+.vintage-button:hover {
+  background-color: #b09a8e; /* Cor do botão ao passar o mouse */
+}
+
+.text-brown {
+  color: #4b3d3d; /* Cor marrom */
+}
+
+.text-vintage-300 {
+  color: #d1b7a1; /* Cor vintage */
+}
+
+.text-vintage-500 {
+  color: #b09a8e; /* Cor vintage mais escura */
+}
+
+.text-vintage-600 {
+  color: #a08a7e; /* Cor vintage ainda mais escura */
+}
+
+.vintage-footer {
+  background-color: #e8d8c3; /* Cor de fundo do footer */
+}
+
+.vintage-heading-hero {
+  font-family: 'Cinzel', serif; /* Fonte para o título */
+  color: #4b3d3d; /* Cor do título */
+}
